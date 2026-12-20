@@ -1,4 +1,14 @@
 # Muhammad Zaryab Khan | Personal Portfolio
+<p align="center">
+  <a href="https://zeeofficial01.github.io/zaryab_portfolio/">
+    <img src="https://img.shields.io/badge/VISIT_MY_LIVE_PORTFOLIO-00C8FF?style=for-the-badge&logo=github&logoColor=white" alt="Visit Live Portfolio">
+  </a>
+</p>
+
+<p align="center">
+  🌐 <strong>Live Website:</strong>
+  <a href="https://zeeofficial01.github.io/zaryab_portfolio/">zeeofficial01.github.io/zaryab_portfolio</a>
+</p>
 
 ### Computer Science Undergraduate | Artificial Intelligence
 
