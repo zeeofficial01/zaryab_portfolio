@@ -1926,6 +1926,40 @@ body.nav-open .nav-backdrop {
   margin-bottom: 22px;
   background: linear-gradient(125deg, rgba(13, 33, 64, 0.88), rgba(15, 22, 54, 0.78));
 }
+.research-focus--paused {
+  background: linear-gradient(125deg, rgba(11, 24, 48, 0.78), rgba(12, 18, 42, 0.7));
+}
+.research-focus--paused .research-focus-art {
+  opacity: .72;
+}
+.research-stage {
+  width: 100%;
+  margin-bottom: 22px;
+}
+.research-stage-list {
+  display: grid;
+  gap: 8px;
+  margin-top: 2px;
+  list-style: none;
+}
+.research-stage-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+.research-stage-list li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  flex-shrink: 0;
+  margin-top: 0.58em;
+  border-radius: 50%;
+  background: var(--cyan);
+  box-shadow: 0 0 8px rgba(56, 189, 248, 0.7);
+}
 .research-focus-main {
   display: flex;
   flex-direction: column;
